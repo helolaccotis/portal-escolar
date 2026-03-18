@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8faff;
+}
+/* portal escolar  */
+.primeiro-bloco {
+    background-color: #2b3a9d;
+    color: white;
+    padding: 35px 50px;
+    height: 130px;
+}
+
+.header-content {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header p {
+    font-size: 13px;
+    opacity: 0.9;
+    margin-top: 4px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: white;
+    width: 480px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.card-header {
+    padding: 22px 30px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.card-header h2 {
+    color: #2b3a9d;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.item-lista, .cadaGrupoDeVariavel {
+    padding: 20px 30px;
+    border-bottom: 1px solid #f2f2f2;
+}
+
+.item-lista:last-child {
+    border-bottom: none;
+}
+
+
+.item-lista:nth-child(even) {
+    background-color: #ffffff;
+}
+
+
+#containerProfessor .item-lista:first-child {
+    background-color: #ffffff;
+}
+
+.item-lista h3 {
+    font-size: 15px;
+    color: #000;
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+
+.item-lista p {
+    font-size: 12px;
+    color: #a0a0a0;
+}
